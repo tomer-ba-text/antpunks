@@ -71,7 +71,7 @@
       $("#strip-top").innerHTML = strip(seeded(P.length, 7), 30);
       $("#stats").innerHTML = [
         ["Total AntPunks", "10,000"], ["Types", "5"], ["Traits", "87"],
-        ["Rarest type", `Agent-Ant · ${typeCount[0]}`], ["Most traits on one AntPunk", "7"], ["Status", "Not minted"],
+        ["Rarest type", `Agent-Ant · ${typeCount[0]}`], ["Most traits on one AntPunk", "7"], ["Claim", "Free · not minted yet"],
       ].map(([l, v]) => `<div class="stat"><div class="label">${l}</div><div class="value">${v}</div></div>`).join("");
       $("#rarest").innerHTML = rare.map((id, i) => {
         const d = describe(id);

@@ -4,6 +4,8 @@
 
 AntPunks is an independent community project. It is not part of AntSeed and is not made, endorsed or run by the AntSeed team. It is also not affiliated with CryptoPunks, Larva Labs, Yuga Labs or the NODE Foundation. All art is original. AntPunks are not minted on any blockchain, and nothing here is for sale.
 
+When AntPunks are minted, all 10,000 will be free to claim, based on participation in building the colony. There is no sale and no mint price.
+
 ## What's here
 
 A static site, no build step:
